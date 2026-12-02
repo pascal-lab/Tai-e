@@ -83,7 +83,8 @@ public class JavaWorldBuilder extends AbstractWorldBuilder {
         JClassLoader loader = new DefaultClassLoader(closedWorld);
         FrontendTypeSystem typeSystem = new FrontendTypeSystem(loader);
         // build classes
-        // the hierarchy-related API in typeSystem should not be called here, as the class hierarchy is not built
+        // the hierarchy-related API in typeSystem should not be called here,
+        // as the class hierarchy is not built
         closedWorld.parallelStream().forEach(source -> {
             JClass jclass = loader.loadClass(source.className());
             JClassBuilder builder;

@@ -37,9 +37,9 @@ public interface ResultHolder {
     <R> void storeResult(String key, R result);
 
     /**
-     * @return {@code true} if the holder contains the result for given id.
+     * @return {@code true} if the holder contains the result for given key.
      */
-    boolean hasResult(String id);
+    boolean hasResult(String key);
 
     /**
      * Given a key, returns the corresponding results.
