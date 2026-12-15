@@ -64,7 +64,7 @@ public class UnionFindSet<E> {
                 root2.parent = root1;
             } else {
                 root2.parent = root1;
-                ++root2.rank;
+                ++root1.rank;
             }
             setCount.decrementAndGet();
             return true;
