@@ -40,6 +40,7 @@ import org.junit.platform.suite.api.Suite;
         StreamsTest.class,
         TwoKeyMapTest.class,
         TwoKeyMultiMapTest.class,
+        UnionFindSetTest.class,
         ViewsTest.class,
 })
 public class CollectionTestSuite {
